@@ -191,7 +191,7 @@ Invalid inputs (missing CLI argument, empty/whitespace-only strings, or non-stri
 
 ## 13. Example Prediction
 
-Using the sample message in `example_input.txt`:
+Example prediction (also see `example_input.txt` for a sample input):
 
 ```bash
 python predict.py "Congratulations! You have won a free prize."
@@ -204,6 +204,8 @@ Prediction      : SPAM
 SPAM probability: 0.7208
 HAM probability : 0.2792
 ```
+
+For the sample in `example_input.txt` (`"Congratulations! You have been selected for a cash reward of Rs. 80000."`), the model outputs `HAM` (`SPAM probability: 0.3666`, `HAM probability: 0.6334`), illustrating domain/era shift since `Rs.` and `80000` are absent from the older UK/Singapore UCI spam vocabulary.
 
 ---
 
