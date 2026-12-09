@@ -232,4 +232,4 @@ Even though `TfidfVectorizer` is unsupervised and never uses `y_test`, fitting i
 
 ## 16. AI Assistance Disclosure
 
-An AI coding assistant (Antigravity / Google Gemini) was used to help structure, implement, test, and document the Python scripts and `README.md`. All code, dataset checks, cross-validation metrics, test evaluation figures, and inference outputs were directly executed and verified in this repository.
+AI assistance: this project was developed with substantial help from an AI coding assistant (Claude, Anthropic), which drafted the code structure, validation logic, statistical checks and documentation. All results, figures and conclusions come from running the code in this repository, and the submitter has reviewed them and can explain them.
